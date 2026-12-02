@@ -1,0 +1,9 @@
+pattern,count,proportion,n_correct_strategies,likelihood_selected_correct_count,likelihood_selected_correct_rate
+000,175,0.0875,0,0,0.0
+001,10,0.005,1,10,1.0
+010,15,0.0075,1,15,1.0
+011,31,0.0155,2,31,1.0
+100,33,0.0165,1,33,1.0
+101,51,0.0255,2,51,1.0
+110,10,0.005,2,10,1.0
+111,1675,0.8375,3,1675,1.0

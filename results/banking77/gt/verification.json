@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "historical_source_hashes_unchanged": 31,
+  "historical_accuracy_cells_verified": 12,
+  "meta_training_rows": 2000,
+  "meta_training_strategy_predictions": 6000,
+  "distinct_qwen_meta_training_generations": 5982,
+  "validation_qwen_predictions_reused": 3009,
+  "test_qwen_predictions_reused": 9240,
+  "new_validation_or_test_qwen_generations": 0,
+  "out_of_fold_rows_per_method": 2000,
+  "selector_predictions_sha256_before_test_evaluation": "68589993c305399cf60ee66ad80f6c11b5480adef266c282c11e309890b1cac5",
+  "test_gold_used_for_fitting_calibration_thresholds_or_model_selection": false,
+  "best_fixed_selected_on_validation": "fixed_similar",
+  "bootstrap_resamples_per_split": 5000,
+  "tabpfn_model_device": "mps",
+  "tabpfn_foundation_weights_finetuned": false
+}

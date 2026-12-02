@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "n": 20,
+  "records": 60,
+  "device": "mps",
+  "invalid": 0,
+  "min_tokens": 556,
+  "max_tokens": 611,
+  "patterns": {
+    "111": 18,
+    "100": 1,
+    "101": 1
+  },
+  "ledger_identity": "f3a14ea10a3990cfa0267957144922d1ddcb78e49de679ce5e4ddf86ff003e7c"
+}

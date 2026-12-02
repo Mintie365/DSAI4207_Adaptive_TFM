@@ -1,0 +1,223 @@
+{
+  "original_protocol": {
+    "seed": 42,
+    "dataset": "clinc/oos-eval/data/data_full.json",
+    "dataset_commit": "828f8093932c8fe6ca7936c3d2e52903b1c523de",
+    "in_scope_only": true,
+    "sizes": {
+      "demonstration_pool": 10000,
+      "meta_training": 5000,
+      "validation": 3000,
+      "test": 4500
+    },
+    "k": 8,
+    "top_n": 32,
+    "mmr_lambda": 0.5,
+    "features": [
+      "max_similarity",
+      "mean_similarity",
+      "entropy_bits",
+      "top_label_vote"
+    ],
+    "target": "mean-token gold-label log-likelihood argmax",
+    "tie_order": [
+      0,
+      2,
+      1
+    ],
+    "tie_tolerance": 1e-06,
+    "prompt_version": "clinc150-icl-v1",
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 42,
+    "primary_pair": [
+      "tabpfn_v2",
+      "always_similar"
+    ],
+    "fixed_validation_tie_order": [
+      "similar",
+      "balanced",
+      "diverse"
+    ],
+    "holm_family": "all 10 unordered pairs among 5 deployable methods per split; Oracle comparisons separate",
+    "oracle_witness": "correct Similar, else correct Balanced, else correct Diverse, otherwise Similar; analysis only",
+    "query_gold": "meta-training scoring only; validation/test joined only for evaluation",
+    "test_protocol": "selectors, all choices and validation-best fixed sealed before test metrics",
+    "methodology": "original Banking77 7000/2000/8-shot; CLINC selectors retrained; no tuning on Validation/Test"
+  },
+  "dataset_fingerprint": "69934607a6333355884179b7587718134405246e304bbbbb68fbc4f661de7be8",
+  "intent_count": 150,
+  "strategies": [
+    "similar",
+    "diverse",
+    "balanced"
+  ],
+  "features_in_model_order": [
+    "max_similarity",
+    "mean_similarity",
+    "entropy_bits",
+    "top_label_vote"
+  ],
+  "qwen": {
+    "checkpoint": "Qwen/Qwen2.5-1.5B-Instruct",
+    "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "tokenizer_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "device": "mps",
+    "precision": "torch.float16",
+    "attention": "sdpa",
+    "generation": {
+      "max_length": 20,
+      "max_new_tokens": 32,
+      "min_length": 0,
+      "min_new_tokens": null,
+      "early_stopping": false,
+      "max_time": null,
+      "stop_strings": null,
+      "do_sample": false,
+      "num_beams": 1,
+      "use_cache": true,
+      "cache_implementation": null,
+      "cache_config": null,
+      "return_legacy_cache": null,
+      "prefill_chunk_size": null,
+      "temperature": 1.0,
+      "top_k": 50,
+      "top_p": 1.0,
+      "min_p": null,
+      "typical_p": 1.0,
+      "epsilon_cutoff": 0.0,
+      "eta_cutoff": 0.0,
+      "repetition_penalty": 1.0,
+      "encoder_repetition_penalty": 1.0,
+      "length_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "bad_words_ids": null,
+      "renormalize_logits": false,
+      "forced_bos_token_id": null,
+      "forced_eos_token_id": null,
+      "remove_invalid_values": false,
+      "exponential_decay_length_penalty": null,
+      "suppress_tokens": null,
+      "begin_suppress_tokens": null,
+      "sequence_bias": null,
+      "token_healing": false,
+      "guidance_scale": null,
+      "watermarking_config": null,
+      "num_return_sequences": 1,
+      "output_attentions": false,
+      "output_hidden_states": false,
+      "output_scores": false,
+      "output_logits": null,
+      "return_dict_in_generate": false,
+      "pad_token_id": 151643,
+      "bos_token_id": null,
+      "eos_token_id": 151645,
+      "encoder_no_repeat_ngram_size": 0,
+      "decoder_start_token_id": null,
+      "is_assistant": false,
+      "num_assistant_tokens": 20,
+      "num_assistant_tokens_schedule": "constant",
+      "assistant_confidence_threshold": 0.4,
+      "prompt_lookup_num_tokens": null,
+      "max_matching_ngram_size": null,
+      "assistant_early_exit": null,
+      "assistant_lookbehind": 10,
+      "target_lookbehind": 10,
+      "disable_compile": false,
+      "low_memory": null,
+      "penalty_alpha": null,
+      "dola_layers": null,
+      "diversity_penalty": 0.0,
+      "num_beam_groups": 1,
+      "constraints": null,
+      "force_words_ids": null,
+      "_from_model_config": false,
+      "transformers_version": "4.57.6"
+    },
+    "chat_template_hash": "2e2d2512cfe46af53dc1eed45368ecaab26ac4461c480e6b69fe571cf0ceaa75",
+    "tokenization": {
+      "add_special_tokens": false,
+      "truncation": false,
+      "padding": false
+    },
+    "software": {
+      "python": "3.12.14",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "scikit-learn": "1.9.1",
+      "datasets": "4.8.5",
+      "torch": "2.15.0",
+      "sentence-transformers": "5.7.0",
+      "transformers": "4.57.6"
+    },
+    "cpu_threads": 6,
+    "all_parameters_frozen": true,
+    "evaluation_mode": true,
+    "mps_fallback_environment": "unset",
+    "clinc_prompt_version": "clinc150-icl-v1"
+  },
+  "embedding": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "batch_size": 64,
+    "max_seq_length": 256,
+    "device": "cpu"
+  },
+  "seed": 42,
+  "internal_cv": {
+    "n_folds": 5,
+    "shuffle": true,
+    "strata": "S/D/B correctness pattern"
+  },
+  "supervision": "Three independent binary greedy correctness labels; invalid prediction = incorrect",
+  "logistic_regression": {
+    "scaler": "StandardScaler fit on training partition only",
+    "C": 1.0,
+    "class_weight": null,
+    "max_iter": 2000
+  },
+  "tabpfn": {
+    "version": "v2",
+    "device": "mps",
+    "n_estimators": 4,
+    "checkpoint": {
+      "repository": "Prior-Labs/TabPFN-v2-clf",
+      "revision": "275f19d2add9c2c0de38f9ebaded3856599fa2e7",
+      "filename": "tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+      "path": "data/hub_cache/models--Prior-Labs--TabPFN-v2-clf/snapshots/275f19d2add9c2c0de38f9ebaded3856599fa2e7/tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+      "sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49"
+    },
+    "foundation_weight_finetuning": false,
+    "final_prediction_batch_size": 1000
+  },
+  "route": "Argmax over the three estimated correctness probabilities",
+  "exact_probability_tie_order": [
+    "similar",
+    "balanced",
+    "diverse"
+  ],
+  "calibration": "No posthoc calibration; ten equal-width diagnostic bins",
+  "fixed_baseline_rule": "Maximum original Validation accuracy with S/B/D tie order",
+  "primary_fixed_from_validation": "balanced",
+  "secondary_fixed": "similar",
+  "statistics": {
+    "resamples": 5000,
+    "seed": 42,
+    "ci": "Query-paired 95% percentile",
+    "test": "Two-sided exact McNemar",
+    "adjustment": "Holm across 12 prespecified contrasts per split"
+  },
+  "test_role": "Previously examined, supplementary only; use gold only after sealing all decisions",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "datasets": "4.8.5",
+    "torch": "2.15.0",
+    "sentence-transformers": "5.7.0",
+    "transformers": "4.57.6",
+    "tabpfn": "9.2.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

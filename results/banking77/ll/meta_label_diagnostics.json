@@ -1,0 +1,32 @@
+{
+  "n": 2000,
+  "complete": true,
+  "distribution": {
+    "similar": 893,
+    "balanced": 643,
+    "diverse": 464
+  },
+  "mean_margin": 0.042273575123508184,
+  "class_proportions": {
+    "similar": 0.4465,
+    "diverse": 0.232,
+    "balanced": 0.3215
+  },
+  "majority_meta_label_accuracy": 0.4465,
+  "median_margin": 0.00012225745922478382,
+  "effectively_tied_queries": 61,
+  "small_margin_counts": {
+    "1e-06": 61,
+    "0.0001": 951,
+    "0.001": 1375,
+    "0.01": 1606,
+    "0.1": 1818
+  },
+  "tie_tolerance": 1e-06,
+  "tie_order": [
+    "similar",
+    "balanced",
+    "diverse"
+  ],
+  "target_caution": "Gold-label likelihood argmax need not match greedy 0-1 correctness; Validation targets are not constructed."
+}

@@ -1,0 +1,33 @@
+{
+  "internal_holdout_accuracy": 0.4475,
+  "internal_holdout_macro_f1": 0.20610247553252736,
+  "holdout_size": 400,
+  "actual_devices": [
+    "mps"
+  ],
+  "package_version": "9.2.0",
+  "checkpoint": {
+    "repository": "Prior-Labs/TabPFN-v2-clf",
+    "revision": "275f19d2add9c2c0de38f9ebaded3856599fa2e7",
+    "filename": "tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+    "path": "data/hub_cache/models--Prior-Labs--TabPFN-v2-clf/blobs/cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49",
+    "sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49"
+  },
+  "device": "mps",
+  "n_estimators": 4,
+  "version": "v2",
+  "random_state": 42,
+  "resolved_n_estimators": 4,
+  "model_parameters": "{'auto_scale_n_estimators': True, 'average_before_softmax': False, 'balance_probabilities': False, 'categorical_features_indices': None, 'device': 'mps', 'differentiable_input': False, 'enable_torch_compile': False, 'eval_metric': None, 'fit_mode': 'fit_preprocessors', 'ignore_pretraining_limits': False, 'inference_config': None, 'inference_precision': 'auto', 'keep_cache_on_device': True, 'kv_cache_precision': None, 'memory_saving_mode': 'auto', 'model_path': 'data/hub_cache/models--Prior-Labs--TabPFN-v2-clf/blobs/cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49', 'n_estimators': 4, 'n_jobs': None, 'n_preprocessing_jobs': 1, 'random_state': 42, 'show_progress_bar': False, 'softmax_temperature': 'auto', 'tuning_config': None}",
+  "fit_seconds": 4.660690874996362,
+  "validation_prediction_seconds": 1.9175934590166435,
+  "n_training": 2000,
+  "n_validation": 1003,
+  "features": [
+    "max_similarity",
+    "mean_similarity",
+    "entropy_bits",
+    "top_label_vote"
+  ],
+  "timing_note": "fit_seconds includes internal CV/holdout; prediction_seconds includes predict and predict_proba; per-query CSV timing is batch mean, not individually measured"
+}

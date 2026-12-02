@@ -1,0 +1,24 @@
+{
+  "nested_oof_accuracy": 0.3455,
+  "nested_oof_macro_f1": 0.32510887823657614,
+  "best_parameters": {
+    "classifier__C": 0.01,
+    "classifier__class_weight": "balanced"
+  },
+  "folds": 5,
+  "validation_used_for_tuning": false,
+  "internal_holdout_accuracy": 0.3475,
+  "internal_holdout_macro_f1": 0.33596822567410806,
+  "holdout_size": 400,
+  "fit_seconds": 0.9987494999950286,
+  "validation_prediction_seconds": 0.00023750000400468707,
+  "n_training": 2000,
+  "n_validation": 1003,
+  "features": [
+    "max_similarity",
+    "mean_similarity",
+    "entropy_bits",
+    "top_label_vote"
+  ],
+  "timing_note": "fit_seconds includes internal CV/holdout; prediction_seconds includes predict and predict_proba; per-query CSV timing is batch mean, not individually measured"
+}

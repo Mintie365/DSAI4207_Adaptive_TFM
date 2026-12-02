@@ -1,0 +1,6 @@
+method,beneficial,harmful,neutral_switches,switch_rate,rescue_rate,similar,diverse,balanced,helped_fraction,harmed_fraction
+always_similar,0,0,0,0.0,0.0,1003,0,0,0.0,0.0
+always_diverse,15,37,951,1.0,0.75,0,1003,0,0.014955134596211365,0.036889332003988036
+always_balanced,19,28,956,1.0,0.95,0,0,1003,0.018943170488534396,0.027916251246261216
+logistic_regression,4,10,589,0.6011964107676969,0.2,400,499,104,0.003988035892323031,0.009970089730807577
+tabpfn_v2,0,0,0,0.0,0.0,1003,0,0,0.0,0.0

@@ -1,0 +1,144 @@
+{
+  "overall": {
+    "count": 5000,
+    "proportion": 1.0,
+    "likelihood_correct": 4756,
+    "likelihood_alignment": 0.9512
+  },
+  "all_succeed": {
+    "count": 4549,
+    "proportion": 0.9098,
+    "likelihood_correct": 4549,
+    "likelihood_alignment": 1.0
+  },
+  "all_fail": {
+    "count": 223,
+    "proportion": 0.0446,
+    "likelihood_correct": 0,
+    "likelihood_alignment": 0.0
+  },
+  "informative": {
+    "count": 228,
+    "proportion": 0.0456,
+    "likelihood_correct": 207,
+    "likelihood_alignment": 0.9078947368421053
+  },
+  "exactly_one_correct": {
+    "count": 88,
+    "proportion": 0.0176,
+    "likelihood_correct": 73,
+    "likelihood_alignment": 0.8295454545454546
+  },
+  "two_correct": {
+    "count": 140,
+    "proportion": 0.028,
+    "likelihood_correct": 134,
+    "likelihood_alignment": 0.9571428571428572
+  },
+  "any_correct": {
+    "count": 4777,
+    "proportion": 0.9554,
+    "likelihood_correct": 4756,
+    "likelihood_alignment": 0.9956039355243876
+  },
+  "pattern_000": {
+    "count": 223,
+    "proportion": 0.0446,
+    "likelihood_correct": 0,
+    "likelihood_alignment": 0.0
+  },
+  "pattern_001": {
+    "count": 17,
+    "proportion": 0.0034,
+    "likelihood_correct": 11,
+    "likelihood_alignment": 0.6470588235294118
+  },
+  "pattern_010": {
+    "count": 30,
+    "proportion": 0.006,
+    "likelihood_correct": 25,
+    "likelihood_alignment": 0.8333333333333334
+  },
+  "pattern_011": {
+    "count": 65,
+    "proportion": 0.013,
+    "likelihood_correct": 62,
+    "likelihood_alignment": 0.9538461538461539
+  },
+  "pattern_100": {
+    "count": 41,
+    "proportion": 0.0082,
+    "likelihood_correct": 37,
+    "likelihood_alignment": 0.9024390243902439
+  },
+  "pattern_101": {
+    "count": 51,
+    "proportion": 0.0102,
+    "likelihood_correct": 51,
+    "likelihood_alignment": 1.0
+  },
+  "pattern_110": {
+    "count": 24,
+    "proportion": 0.0048,
+    "likelihood_correct": 21,
+    "likelihood_alignment": 0.875
+  },
+  "pattern_111": {
+    "count": 4549,
+    "proportion": 0.9098,
+    "likelihood_correct": 4549,
+    "likelihood_alignment": 1.0
+  },
+  "n": 5000,
+  "oracle_accuracy": 0.9554,
+  "likelihood_label_meta_training_accuracy": 0.9512,
+  "informative_baselines": {
+    "similar": 0.5087719298245614,
+    "diverse": 0.5219298245614035,
+    "balanced": 0.5833333333333334,
+    "uniform_random_expected": 0.5380116959064327
+  },
+  "informative_likelihood_minus_reference": {
+    "similar": 0.3991228070175439,
+    "diverse": 0.38596491228070184,
+    "balanced": 0.32456140350877194,
+    "uniform_random_expected": 0.3698830409356726
+  },
+  "likelihood_strategy_counts": {
+    "similar": 1950,
+    "diverse": 1246,
+    "balanced": 1804
+  },
+  "effective_likelihood_tie_count": 134,
+  "negative_signed_margin_informative": 21,
+  "zero_signed_margin_informative": 0,
+  "positive_signed_margin_informative": 207,
+  "likelihood_score_tolerance": 1e-06,
+  "all_success_share_within_top_two_margin": {
+    "1e-06": {
+      "n": 134,
+      "all_success_n": 122,
+      "all_success_share": 0.9104477611940298
+    },
+    "0.0001": {
+      "n": 2536,
+      "all_success_n": 2464,
+      "all_success_share": 0.9716088328075709
+    },
+    "0.001": {
+      "n": 3844,
+      "all_success_n": 3734,
+      "all_success_share": 0.9713839750260146
+    },
+    "0.01": {
+      "n": 4460,
+      "all_success_n": 4309,
+      "all_success_share": 0.9661434977578476
+    },
+    "0.1": {
+      "n": 4764,
+      "all_success_n": 4530,
+      "all_success_share": 0.9508816120906801
+    }
+  }
+}

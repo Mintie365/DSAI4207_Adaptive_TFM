@@ -1,0 +1,130 @@
+{
+  "n": 2000,
+  "patterns": [
+    {
+      "pattern": "000",
+      "count": 175,
+      "proportion": 0.0875,
+      "n_correct_strategies": 0,
+      "likelihood_selected_correct_count": 0,
+      "likelihood_selected_correct_rate": 0.0
+    },
+    {
+      "pattern": "001",
+      "count": 10,
+      "proportion": 0.005,
+      "n_correct_strategies": 1,
+      "likelihood_selected_correct_count": 10,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "010",
+      "count": 15,
+      "proportion": 0.0075,
+      "n_correct_strategies": 1,
+      "likelihood_selected_correct_count": 15,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "011",
+      "count": 31,
+      "proportion": 0.0155,
+      "n_correct_strategies": 2,
+      "likelihood_selected_correct_count": 31,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "100",
+      "count": 33,
+      "proportion": 0.0165,
+      "n_correct_strategies": 1,
+      "likelihood_selected_correct_count": 33,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "101",
+      "count": 51,
+      "proportion": 0.0255,
+      "n_correct_strategies": 2,
+      "likelihood_selected_correct_count": 51,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "110",
+      "count": 10,
+      "proportion": 0.005,
+      "n_correct_strategies": 2,
+      "likelihood_selected_correct_count": 10,
+      "likelihood_selected_correct_rate": 1.0
+    },
+    {
+      "pattern": "111",
+      "count": 1675,
+      "proportion": 0.8375,
+      "n_correct_strategies": 3,
+      "likelihood_selected_correct_count": 1675,
+      "likelihood_selected_correct_rate": 1.0
+    }
+  ],
+  "overall": {
+    "count": 2000,
+    "proportion": 1.0,
+    "likelihood_correct": 1825,
+    "likelihood_alignment": 0.9125
+  },
+  "all_succeed": {
+    "count": 1675,
+    "proportion": 0.8375,
+    "likelihood_correct": 1675,
+    "likelihood_alignment": 1.0
+  },
+  "all_fail": {
+    "count": 175,
+    "proportion": 0.0875,
+    "likelihood_correct": 0,
+    "likelihood_alignment": 0.0
+  },
+  "informative": {
+    "count": 150,
+    "proportion": 0.075,
+    "likelihood_correct": 150,
+    "likelihood_alignment": 1.0
+  },
+  "exactly_one_correct": {
+    "count": 58,
+    "proportion": 0.029,
+    "likelihood_correct": 58,
+    "likelihood_alignment": 1.0
+  },
+  "two_correct": {
+    "count": 92,
+    "proportion": 0.046,
+    "likelihood_correct": 92,
+    "likelihood_alignment": 1.0
+  },
+  "any_correct": {
+    "count": 1825,
+    "proportion": 0.9125,
+    "likelihood_correct": 1825,
+    "likelihood_alignment": 1.0
+  },
+  "likelihood_label_meta_training_accuracy": 0.9125,
+  "correctness_oracle_accuracy": 0.9125,
+  "informative_baselines": {
+    "similar": 0.6266666666666667,
+    "diverse": 0.37333333333333335,
+    "balanced": 0.6133333333333333,
+    "uniform_random_expected": 0.5377777777777778
+  },
+  "informative_likelihood_minus_reference": {
+    "similar": 0.3733333333333333,
+    "diverse": 0.6266666666666667,
+    "balanced": 0.3866666666666667,
+    "uniform_random_expected": 0.4622222222222222
+  },
+  "likelihood_strategy_counts": {
+    "similar": 893,
+    "diverse": 464,
+    "balanced": 643
+  }
+}
