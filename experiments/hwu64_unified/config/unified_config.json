@@ -1,0 +1,83 @@
+{
+  "seed": 42,
+  "model_manifest": "model_manifest.json",
+  "dataset_split_manifest": "dataset_split_manifest.json",
+  "encoder": {
+    "device": "cpu",
+    "dtype": "float32",
+    "normalized": true,
+    "max_seq_length": 256,
+    "batch_size": 64,
+    "dimension": 384
+  },
+  "qwen": {
+    "device": "mps",
+    "precision": "float16",
+    "attention": "sdpa",
+    "generation": {
+      "max_new_tokens": 32,
+      "num_beams": 1,
+      "do_sample": false,
+      "use_cache": true,
+      "eos_token_id": 151645,
+      "pad_token_id": 151643
+    },
+    "batch_size": 1
+  },
+  "prompt_version": "hwu64-icl-v1",
+  "max_input_tokens": 4096,
+  "k": 8,
+  "top_n": 32,
+  "mmr_lambda": 0.5,
+  "features": [
+    "max_similarity",
+    "mean_similarity",
+    "entropy_bits",
+    "top_label_vote"
+  ],
+  "strategies": [
+    "similar",
+    "diverse",
+    "balanced"
+  ],
+  "tie_priority": [
+    "similar",
+    "balanced",
+    "diverse"
+  ],
+  "ll_tolerance": 1e-06,
+  "gt_tolerance": 0,
+  "lr_ll": {
+    "C": [
+      0.01,
+      0.1,
+      1,
+      10
+    ],
+    "class_weight": [
+      null,
+      "balanced"
+    ],
+    "outer": 5,
+    "inner": 4,
+    "final_cv": 5,
+    "scoring": "f1_macro"
+  },
+  "lr_gt": {
+    "C": 1,
+    "class_weight": null
+  },
+  "lr_max_iter": 2000,
+  "tabpfn_estimators": 4,
+  "gt_oof_folds": 5,
+  "bootstrap": {
+    "seed": 42,
+    "replicates": 5000,
+    "percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "baseline": "validation accuracy",
+  "historical_test_exposure": true
+}
