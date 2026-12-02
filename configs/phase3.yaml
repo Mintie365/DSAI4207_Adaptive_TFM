@@ -1,0 +1,17 @@
+seed: 42
+output: results/phase3
+feature_version: top32-four-v1
+features: [max_similarity, mean_similarity, entropy_bits, top_label_vote]
+tie_tolerance: 0.000001
+tie_order: [0, 2, 1]
+small_margin_thresholds: [0.000001, 0.0001, 0.001, 0.01, 0.1]
+smoke_queries: 32
+cv_folds: 5
+logistic_c: [0.01, 0.1, 1.0, 10.0]
+logistic_class_weight: [null, balanced]
+tabpfn:
+  version: v2
+  n_estimators: 4
+  device: mps
+  holdout_fraction: 0.2
+bootstrap_replicates: 5000

@@ -1,0 +1,36 @@
+seed: 42
+paths:
+  raw: data/raw
+  splits: data/splits
+  embeddings: data/embeddings
+  results: results/phase1
+  hub_cache: data/hub_cache
+dataset:
+  name: PolyAI/banking77
+  revision: 1846984189f2bc0ac51c6fc3a600fa9e1714e0c6
+  expected_train: 10003
+  expected_test: 3080
+  expected_classes: 77
+  sizes:
+    demonstration_pool: 7000
+    meta_training: 2000
+    validation: 1003
+audit:
+  near_duplicate_threshold: 0.90
+  batch_size: 256
+embedding:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  revision: 1110a243fdf4706b3f48f1d95db1a4f5529b4d41
+  batch_size: 64
+  max_seq_length: 256
+  device: auto  # CUDA if available, CPU otherwise (including on Apple Silicon).
+retrieval:
+  candidate_pool_size: 32
+  exclude_identical_text: true
+selection:
+  k: 8
+  supported_k: [4, 8, 12]
+  random_seeds: [42, 43, 44, 45, 46]
+  mmr_lambda: 0.5
+demo:
+  num_queries: 8
