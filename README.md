@@ -1,6 +1,6 @@
 # Adaptive Demonstration Selection for In-Context Intent Classification
 
-This repository contains the experiment runners and selected saved outputs for Banking77, HWU64 and CLINC150. To inspect a completed run, start with the metric CSVs under `results/banking77/` or `results/clinc150/`. HWU64 includes runnable source for both supervision methods and a saved smoke check. Its full prediction and evaluation tables were unavailable.
+This repository contains the experiment runners and selected saved outputs for Banking77, HWU64 and CLINC150. To inspect completed runs, start with the metric CSVs under `results/banking77/` or `results/clinc150/`, and the saved prediction and evaluation outputs under `results/hwu64/`. HWU64 includes both likelihood-based (LL) and ground-truth (GT) experiment results, together with configuration files and a smoke test.
 
 ## Project overview
 
@@ -20,7 +20,7 @@ Logistic regression (LR) and TabPFN-v2 use four features of the candidate pool. 
 | `experiments/*_8shot_ground_truth/` | Banking77 and CLINC150 GT generation, binary fitting, out-of-fold (OOF) evaluation, paired tests and figures. |
 | `experiments/hwu64/` | Historical HWU64 LL pipeline and three-head GT extension. Uses its own `src/` package and `configs/hwu64.yaml`. |
 | `experiments/hwu64_unified/` | Later joint LL/GT implementation with separate settings, split and prompt manifests, resumable generation and OOF training. |
-| `results/<dataset>/` | Archived tables and figures from the original runs. `ll/` and `gt/` distinguish supervision. HWU64 has `smoke/` only. |
+| `results/<dataset>/` | Archived experiment outputs. `ll/` and `gt/` distinguish supervision methods. HWU64 includes prediction CSVs, evaluation summaries, diagnostics and configurations. |
 | `tests/` | Shared offline tests with synthetic data, a label-vocabulary fixture and mocked inference. |
 
 ## Requirements and installation
@@ -193,8 +193,7 @@ Run preparation once in a fresh run directory. Generation resumes from its local
 | Accuracy, macro-F1, invalid counts, retrospective oracle and switch counts | Banking77 LL uses `experiments/banking77_8shot_final_test/analysis.py`. CLINC150 LL uses `experiments/clinc150_8shot/analysis.py`. Each GT `evaluate.py` scores the chosen strategies alongside the fixed strategies. Start with `results/<dataset>/<ll or gt>/test_metrics.csv`. |
 | OOF correctness probabilities | The Banking77 and CLINC150 GT evaluators fit three heads per selector within each training fold. `oof_metrics.csv` contains ROC-AUC, average precision, Brier score, log-loss and 10-bin ECE. `oof_calibration_bins.csv` holds the reliability bins. |
 | Uncertainty and paired tests | LL analysis and GT evaluation compute paired query bootstrap intervals with 5,000 resamples and seed 42, exact McNemar tests and split-specific comparison families. The archived `paired_comparisons.csv` files give contrasts and adjusted p-values where applied. Banking77 LL validation has a separate `validation_statistical_comparisons.csv`. |
-| HWU64 metrics | Historical `src/pipeline.py` and `src/correctness_experiment.py` implement evaluation, oracle, paired tests and switching. The later runner supplies OOF training code. Its downstream evaluation/plotting script and full-run outputs were unavailable. |
-
+| HWU64 metrics | Saved LL and GT prediction tables, evaluation summaries, meta-training diagnostics and paired-comparison statistics are available under `results/hwu64/`. |
 After the LL artifacts are present, these commands rebuild Banking77 test metrics and figures, then CLINC150 LL figures from its split metrics. The GT commands above include the figure stages. Historical HWU64 LL draws its figures inside `evaluate_predictions()`.
 
 ```bash
@@ -208,4 +207,4 @@ Seed 42, Top-32 retrieval, eight demonstrations, MMR λ = 0.5, single-beam greed
 
 For a query-level check of the two training targets, join the archived LL `meta_training_dataset.csv` and GT `meta_training_correctness.csv` on `query_id`. The LL selector metadata beside the training table records the selected LR hyperparameters and TabPFN fit details.
 
-The archived results and newly generated files have separate locations. Historical verification JSON describes the original runs and can refer to omitted journals or fitted states. A new run generates its own seals and checks. The saved HWU64 smoke diagnostic covers 20 meta-training queries and 60 strategy predictions. No complete HWU64 held-out prediction table, OOF metric table or paired-test output was recovered locally.
+The archived results and newly generated files have separate locations. Historical verification JSON describes the original runs and can refer to omitted journals or fitted states. A new run generates its own seals and checks. The saved HWU64 smoke diagnostic covers 20 meta-training queries and 60 strategy predictions. Additional LL and GT experiment outputs are archived under `results/hwu64/`. The saved files include held-out predictions and evaluation summaries; The repository provides the saved evaluation summaries and statistical comparison outputs where available.
